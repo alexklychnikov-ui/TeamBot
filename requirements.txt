@@ -1,0 +1,15 @@
+# Telegram Bot
+pyTelegramBotAPI
+
+# Environment variables
+python-dotenv
+
+# Haystack AI и интеграции
+haystack-ai
+pinecone-haystack
+
+# OpenAI (используется через proxyapi.ru)
+openai
+
+# Pinecone клиент (новый пакет)
+pinecone
